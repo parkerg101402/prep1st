@@ -5,13 +5,27 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Prep 1st Brand Colors
+export const Prep1stColors = {
+  purple: '#6B46C1', // Main brand color - purple
+  purpleDark: '#553C9A', // Darker purple for variations
+  purpleLight: '#8B5CF6', // Lighter purple
+  gold: '#D4AF37', // Accent color - gold
+  goldDark: '#B8941F', // Darker gold
+  goldLight: '#F4D03F', // Lighter gold
+  white: '#FFFFFF',
+  black: '#000000',
+  textOnPurple: '#FFFFFF',
+  textOnGold: '#FFFFFF',
+};
+
+const tintColorLight = Prep1stColors.purple;
+const tintColorDark = Prep1stColors.gold;
 
 export const Colors = {
   light: {
     text: '#11181C',
-    background: '#fff',
+    background: Prep1stColors.purple,
     tint: tintColorLight,
     icon: '#687076',
     tabIconDefault: '#687076',
@@ -19,7 +33,7 @@ export const Colors = {
   },
   dark: {
     text: '#ECEDEE',
-    background: '#151718',
+    background: Prep1stColors.purpleDark,
     tint: tintColorDark,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
