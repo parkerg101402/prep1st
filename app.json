@@ -9,27 +9,28 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true,
+      "supportsTablet": false,
       "bundleIdentifier": "com.prep1st.satstudy",
-      "buildNumber": "1",
+      "buildNumber": "2",
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to upload study work images.",
-        "NSCameraUsageDescription": "This app needs access to your camera to take photos of your study work."
+        "NSCameraUsageDescription": "This app needs access to your camera to take photos of your study work.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
       "package": "com.prep1st.satstudy",
-      "versionCode": 1,
+      "versionCode": 3,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#6B46C1",
+        "foregroundImage": "./assets/images/icon.png"
       },
+      "icon": "./assets/images/icon.png",
       "permissions": [
-        "CAMERA",
-        "READ_EXTERNAL_STORAGE",
-        "WRITE_EXTERNAL_STORAGE"
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
       ],
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
@@ -65,13 +66,14 @@
       "reactCompiler": true
     },
     "extra": {
+      "router": {},
       "eas": {
-        "projectId": "your-eas-project-id"
+        "projectId": "bd50e6a3-ead6-4c1f-88ae-e5b0c7dc6cb0"
       }
     },
     "privacy": "public",
     "description": "SAT Study Check-In app for students and instructors to track study hours, upload study work, and manage classes.",
     "privacyPolicy": "https://parkerg101402.github.io/prep1st/privacy-policy.html",
-    "supportUrl": "https://parkerg101402.github.io/prep1st"
+    "supportUrl": "https://parkerg101402.github.io/prep1st/support.html"
   }
 }
